@@ -1224,6 +1224,7 @@ A wireframe is a visual mockup that outlines the basic structure of the site or 
 - [Tinkercad](https://www.tinkercad.com) — a free, easy-to-use app for 3D design, electronics, and coding. ![free.svg](https://github.com/LisaDziuba/Awesome-Design-Tools/blob/master/Media/free.svg)
 - [Vectary](https://www.vectary.com/) — create beautiful 3D models with our drag and drop 3D modeling tool.
 - [3D Slash](https://www.3dslash.net) — 3D modeling tool, available on all devices and all OS, online and offline.
+- [Mint Modeler](https://mint.gg/) — AI 3D model generator, Blender add-on, remote MCP server, and 8,573+ free CC0 1.0 GLB 3D models.
 
 </article>
 

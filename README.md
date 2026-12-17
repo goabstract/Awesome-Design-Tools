@@ -419,6 +419,7 @@ I bet you heard about Design Systems, as it’s a pretty trendy topic. Design sy
 - [Storybook](https://storybook.js.org/) — an open-source tool for developing UI components in isolation for React, Vue, and Angular. ![open-source.svg](https://github.com/LisaDziuba/Awesome-Design-Tools/blob/master/Media/open-source.svg)
 - [Symbol Design System](https://symboldesign.co/) — design System for Sketch-based on atomic elements.
 - [Toolabs](https://www.toolabs.com/) — design systems and components based design, prototype and development tool. It's not public yet but you can apply to the early access.
+- [uivars](https://github.com/NurRehman/uivars) - UI design tokens in one command. DTCG tokens.json to CSS variables, Tailwind v4, TypeScript, Swift, Kotlin, and Figma Variables, with a drift doctor for CI. ![open-source.svg](https://github.com/LisaDziuba/Awesome-Design-Tools/blob/master/Media/open-source.svg)
 - [Zeroheight](https://www.zeroheight.com/) — style guides created by designers, extended by developers, and editable by everyone.
 
 <div class="banner banner--yellow">

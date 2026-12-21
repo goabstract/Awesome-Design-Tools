@@ -762,6 +762,7 @@ You can also do your logo design with Adobe Photoshop, GIMP, Inkscape, Krita and
 A mockup is a visual way of representing the product. While a wireframe mostly represents a product’s structure, a mockup shows how the product is going to look like. These mockup tools that help you create and collaborate on mockups, wireframes, diagrams, and prototypes:
 
 - [Artboard Studio](https://artboard.studio/) — online graphic design application mainly focused on product mockups.
+- [AppScreenshots](https://appscreenshots.net/) — browser-based app store screenshot generator for iOS and Android with device mockups, custom captions and PNG export.
 - [Cleanmock](https://cleanmock.com) — create stunning mockups using the latest device frames like iPhone & custom backgrounds.
 - [Craftwork Design](https://craftwork.design/) — free and premium high-quality digital products that make your work faster and easier.
 - [Device Shots](https://deviceshots.com) — a tool that helps you create beautiful device mockups with the screenshot of your website or mobile application, for free.

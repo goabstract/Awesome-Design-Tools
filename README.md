@@ -216,6 +216,7 @@ Looking to try some tools for agile design and development collaboration? Good i
 - [Filestage](https://filestage.io/) — an agile content approval software that helps you to review videos, designs, and documents with clients and co-workers.
 - [Float](https://www.float.com/) — a tool to plan your projects and schedule your team’s time all in one place.
 - [Gallery](https://material.io/tools/gallery/) — a collaborative tool for uploading design work, getting feedback, and tracking revisions. ![free.svg](https://github.com/LisaDziuba/Awesome-Design-Tools/blob/master/Media/free.svg) ![open-source.svg](https://github.com/LisaDziuba/Awesome-Design-Tools/blob/master/Media/open-source.svg)
+- [Hitet](https://hitet.com) — visual workspace for whiteboards, flowcharts, mind maps, kanban boards, forms, and docs, with a hosted MCP server for AI agents.
 - [HiveDesk](https://www.hivedesk.com/) — an automatic time tracking for remote employees with screenshots. It makes it easier to monitor the productivity of remote employees and manage projects.
 - [Jira](https://www.atlassian.com/software/jira) — software development tool used by agile teams.
 - [Jitsi](https://jitsi.org/) — multi-platform open-source video conferencing you can install yourself or use on their servers. ![free.svg](https://github.com/LisaDziuba/Awesome-Design-Tools/blob/master/Media/free.svg) ![open-source.svg](https://github.com/LisaDziuba/Awesome-Design-Tools/blob/master/Media/open-source.svg)

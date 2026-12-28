@@ -714,13 +714,13 @@ Information architecture helps designers organize and structure content inside w
 - [Octopus.do](https://octopus.do) — visual sitemap builder. Build your website structure in real-time and rapidly share it to collaborate with your team or clients.
 - [OmniGraffle](https://www.omnigroup.com/omnigraffle/) — сreate beautiful diagrams and designs with this powerful and easy to use app.![mac.svg](https://github.com/LisaDziuba/Awesome-Design-Tools/blob/master/Media/mac.svg)
 - [OptimalSort](https://www.optimalworkshop.com/optimalsort) — card sorting tool that allows you to understand how people categorize content in your UI.
+- [SVG Diagram](https://svgdiagram.ai/) — open-source diagram editor and 1,073 editable SVG templates in 15 languages with zero-login browser editing, watermark-free SVG/PNG export, CLI, MCP server, and Figma plugin.
 - [Treejack](https://www.optimalworkshop.com/treejack) — upload your proposed sitemap to see how a user would move through your site.
 - [WriteMaps](https://writemaps.com/) — create sitemaps that impress! Plan out the pages and content for your next website project in a visual, fun, and beautiful manner.
 
 </article>
 
 <article id="logo-design">
-
 ### Logo Design
 
 A logo is the starting point of your brand identity. It reflects the product mission, functionality and brand message. Ideally, the logo creates a strong connection between your product and the users. Logo design is an art, as well as many other design disciplines. With the right logo design tools, this art can be done right a bit faster.

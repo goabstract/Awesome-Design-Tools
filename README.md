@@ -956,6 +956,7 @@ Often marketing teams need well-design materials. It can be different banners, p
 </article>
 
 <article id="sound-design">
+- **[FreeAIClipping Video Thumbnail Maker](https://freeaiclipping.net/tools/video-thumbnail-maker)** — Browser-local YouTube & Shorts thumbnail maker that pulls sharp frames from local MP4/MOV/WebM videos, overlays 16:9 & 9:16 platform safe zones, and exports <=2MB thumbnails with zero upload. Includes an official verified Chrome Web Store & Firefox Add-ons extension.
 
 ### Sound Design
 
